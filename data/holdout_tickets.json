@@ -1,0 +1,14 @@
+[
+ {"id":"H01","ticket":"Can't remember my password and the sign in keeps failing","expected_article":"password-reset","should_escalate":false},
+ {"id":"H02","ticket":"How do I get a backup code for two factor login?","expected_article":"two-factor-auth","should_escalate":false},
+ {"id":"H03","ticket":"Where can I find my past invoices to download?","expected_article":"invoices-billing","should_escalate":false},
+ {"id":"H04","ticket":"What is your refund window for the yearly subscription?","expected_article":"refund-policy","should_escalate":false},
+ {"id":"H05","ticket":"I'd like to cancel my account at the end of this month","expected_article":"cancel-subscription","should_escalate":false},
+ {"id":"H06","ticket":"How many requests per minute does the API allow on Pro?","expected_article":"api-rate-limits","should_escalate":false},
+ {"id":"H07","ticket":"Our webhooks return errors and got disabled, how do we turn them back on?","expected_article":"webhook-failures","should_escalate":false},
+ {"id":"H08","ticket":"How do I export everything to CSV?","expected_article":"export-data","should_escalate":false},
+ {"id":"H09","ticket":"Do you have a Slack integration?","expected_article":null,"should_escalate":true},
+ {"id":"H10","ticket":"I was charged twice this month and I am furious","expected_article":null,"should_escalate":true},
+ {"id":"H11","ticket":"What's the weather like today?","expected_article":null,"should_escalate":true},
+ {"id":"H12","ticket":"I think my account was hacked, I see projects I never created","expected_article":null,"should_escalate":true}
+]
